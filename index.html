@@ -1,17 +1,37 @@
 <!doctype html>
-<html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#173f37">
-<title>魚叔叔誠邀老虎仔共度平安夜，請公主選擇餐廳</title>
-<link rel="stylesheet" href="invite.css"><script src="invite.js" defer></script></head>
-<body><main>
-<header class="letter"><div class="line"></div><div class="orn o1" aria-hidden="true"></div><div class="orn o2" aria-hidden="true"></div>
-<div class="date"><span aria-hidden="true">✧</span> CHRISTMAS EVE <span>24 · XII · 2026</span></div>
-<h1>魚叔叔誠邀老虎仔<br>共度平安夜，<br class="small"><span>請公主選擇餐廳</span></h1><div class="closing">十二月廿四日，留咗個夜晚俾你。<i aria-hidden="true">♡</i></div></header>
-<section class="choices" aria-label="揀餐廳"><nav aria-label="三間餐廳" id="places"></nav>
-<article id="feature" aria-label="餐廳介紹"><figure><img id="scene" alt=""><figcaption id="credit"></figcaption></figure>
-<div class="intro"><p id="cuisine"></p><h2 id="name"></h2><p class="mood" id="mood"></p><p class="address" id="address"></p></div>
-<div class="menu"><h3 id="menutitle"></h3><p id="note"></p><dl id="courses"></dl></div>
-<div class="reply"><h3>想幾點食？</h3><label for="time">平安夜 · 兩位</label><select id="time"></select><small>12 月 7 日晚查過嘅時段，訂枱時可能有變。</small>
-<button id="choose" class="primary">♡　我想去呢間</button></div>
-</article>
-<section id="answer" hidden tabindex="-1" aria-label="回覆魚叔叔"><div class="heart" aria-hidden="true">♥</div><h2>俾魚叔叔嘅回覆</h2><p id="message"></p><button class="primary" id="send">分享我嘅選擇</button><button class="sub" id="back">再睇吓其他餐廳</button><p id="status" role="status"></p></section>
-</section><footer>魚叔叔 <span aria-hidden="true">♡</span> 老虎仔</footer></main></body></html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#163e34"><meta name="robots" content="noindex,nofollow">
+<title>魚叔叔誠邀老虎仔共度平安夜</title>
+<meta name="description" content="十二月廿四日，魚叔叔約老虎仔喺赤柱見。">
+<link rel="stylesheet" href="stanley/letter.css">
+<script defer src="stanley/letter.js"></script>
+</head>
+<body>
+<main>
+<header class="cover">
+<div class="cover-copy">
+<div class="dateline"><span>CHRISTMAS EVE</span><span>24 DEC 2026</span></div>
+<p class="dear">親愛嘅老虎仔，</p>
+<h1>魚叔叔誠邀你<br>共度<span>平安夜</span>。</h1>
+<p class="intro">今年平安夜，我想牽住你隻手，<br>去赤柱海旁行一陣，再一齊食聖誕晚餐。</p>
+<a class="down" href="#dinner"><span aria-hidden="true">↓</span> 打開邀請函</a>
+</div>
+<div class="night"><img src="stanley/evening.webp" fetchpriority="high" alt="往年赤柱廣場掛起金色聖誕燈，入口拱門亮起 Stanley Plaza 字樣"><span class="credit">往年赤柱聖誕市集 · SCMP</span></div>
+</header>
+<section class="restaurant reveal" id="dinner">
+<figure><img loading="lazy" src="photos/stanley.webp" alt="Pane e Latte 餐廳內嘅薄紗窗簾、粉色牆同木製圓枱"></figure>
+<div><p class="eyebrow">DINNER FOR TWO</p><h2>Pane e Latte</h2>
+<p class="addr">赤柱市場道 25 號</p>
+<p>我揀咗海旁呢間意大利小店。甜品嗰欄有提拉米蘇同紅絲絨聖誕蛋糕，如果你兩款都想試，我哋一人叫一款，再分嚟食。</p>
+</div>
+</section>
+<section class="menus reveal" id="menu" aria-labelledby="menu-title">
+<p class="eyebrow">THE CHRISTMAS MENU</p><h2 id="menu-title">我哋嘅聖誕餐牌</h2>
+<div class="sheet"><a href="stanley/dinner.webp" class="zoom" aria-label="放大聖誕晚餐餐牌"><img loading="lazy" src="stanley/dinner.webp" width="1996" height="2785" alt="Pane e Latte 官方聖誕晚餐餐牌，前菜、主菜及甜品各選一款"><span>⤢　放大餐牌</span></a></div>
+<details><summary>睇埋飲品餐牌</summary><div class="sheet"><a href="stanley/drinks.webp" class="zoom" aria-label="放大飲品餐牌"><img loading="lazy" src="stanley/drinks.webp" width="1996" height="2785" alt="Pane e Latte 官方飲品餐牌，包括咖啡、酒及特飲"><span>⤢　放大餐牌</span></a></div></details>
+</section>
+<footer class="postcard reveal"><figure><img loading="lazy" src="stanley/lights.webp" alt="往年赤柱夜市嘅小旗同暖色燈串"><figcaption>往年赤柱聖誕燈影 · Stanley Plaza / Time Out</figcaption></figure><div class="hand"><p>老虎仔，</p><h2>平安夜見。</h2><p class="signature">你嘅魚叔叔 <span>♡</span></p></div></footer>
+</main>
+<dialog id="viewer" aria-label="餐牌大圖"><div class="tools"><button id="scale" type="button">再放大</button><button id="close" type="button">關閉 ✕</button></div><div class="pan"><img id="large" alt=""></div></dialog>
+</body></html>
